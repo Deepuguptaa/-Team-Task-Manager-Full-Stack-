@@ -1,0 +1,9 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+# SQLite local database - do not push to git
+dev.db
+prisma/dev.db
+
+/generated/prisma

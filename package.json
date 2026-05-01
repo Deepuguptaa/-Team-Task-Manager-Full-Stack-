@@ -1,0 +1,10 @@
+{
+  "name": "task-manager-root",
+  "version": "1.0.0",
+  "description": "Team Task Manager - Full Stack App",
+  "scripts": {
+    "build": "npm install --prefix frontend && npm run build --prefix frontend",
+    "start": "node backend/index.js",
+    "postinstall": "npm install --prefix frontend && npm install --prefix backend"
+  }
+}
